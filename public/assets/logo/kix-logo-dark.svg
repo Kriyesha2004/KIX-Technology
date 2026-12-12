@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 80" fill="none" role="img" aria-label="KIX Logo">
+  <!-- K -->
+  <path d="M12 10H29V36L52 10H71L45 39L73 70H53L29 43V70H12V10Z" fill="#0A0A0A"/>
+  <!-- i stem + signature red square dot -->
+  <rect x="83" y="10" width="16" height="14" fill="#D71920"/>
+  <rect x="83" y="29" width="16" height="41" fill="#0A0A0A"/>
+  <!-- X -->
+  <path d="M111 10H130L143 32L156 10H174L153 40L175 70H156L143 48L130 70H111L133 40L111 10Z" fill="#0A0A0A"/>
+</svg>
