@@ -1,3 +1,6 @@
+const BASE_URL = import.meta.env.BASE_URL || '/';
+const asset = (relPath) => `${BASE_URL}${relPath.replace(/^\/+/, '')}`;
+
 export const SITE_META = {
   brandName: 'KIX',
   companyName: 'KIX Tech (Pvt) Ltd',
@@ -108,7 +111,7 @@ export const NAV_ITEMS = [
 ];
 
 export const HERO_DATA = {
-  image: '/assets/hero/kix-showroom-hero.jpg',
+  image: asset('assets/hero/kix-showroom-hero.jpg'),
   imageAlt: 'Inside the KIX Tech showroom in Minuwangoda, Sri Lanka',
   kicker: 'TECHNOLOGY & LIFESTYLE | SRI LANKA',
   portfolioBadge: 'Corporate Portfolio 2026/27',
@@ -170,13 +173,13 @@ export const PEOPLE_DATA = {
     {
       name: 'Sajath Mohamed',
       role: 'FOUNDER & CEO',
-      image: '/assets/leadership/sajath-mohamed.jpg',
+      image: asset('assets/leadership/sajath-mohamed.jpg'),
       alt: 'Sajath Mohamed, Founder & CEO of KIX Tech (Pvt) Ltd',
     },
     {
       name: 'Tharusha Karunarathne',
       role: 'CO-FOUNDER',
-      image: '/assets/leadership/tharusha-karunarathne.jpg',
+      image: asset('assets/leadership/tharusha-karunarathne.jpg'),
       alt: 'Tharusha Karunarathne, Co-Founder of KIX Tech (Pvt) Ltd',
     },
   ],
@@ -186,20 +189,20 @@ export const PEOPLE_DATA = {
     {
       name: 'Shehan Prasanga',
       role: 'STORE MANAGER',
-      image: '/assets/team/shehan-prasanga.jpg',
+      image: asset('assets/team/shehan-prasanga.jpg'),
       alt: 'Shehan Prasanga, Store Manager at KIX',
     },
     {
       name: 'Sachini',
       role: 'ADMIN, WEBSITE & SOCIAL MEDIA MANAGER',
       note: 'Illustrative portrait (AI-generated)',
-      image: '/assets/team/sachini.jpg',
+      image: asset('assets/team/sachini.jpg'),
       alt: 'Sachini, Admin, Website & Social Media Manager at KIX',
     },
     {
       name: 'Isuru',
       role: 'CONTENT CREATOR · VIDEO, REELS & TIKTOK',
-      image: '/assets/team/isuru.jpg',
+      image: asset('assets/team/isuru.jpg'),
       alt: 'Isuru, Content Creator for Video, Reels & TikTok at KIX',
     },
   ],
@@ -213,13 +216,13 @@ export const PEOPLE_DATA = {
     {
       name: 'Maheshi',
       role: 'BRAND MODEL',
-      image: '/assets/brand-models/maheshi.jpg',
+      image: asset('assets/brand-models/maheshi.jpg'),
       alt: 'Maheshi, Brand Model for KIX',
     },
     {
       name: 'Krishan Sachinda',
       role: 'LIFESTYLE BRAND MODEL',
-      image: '/assets/brand-models/krishan-sachinda.jpg',
+      image: asset('assets/brand-models/krishan-sachinda.jpg'),
       alt: 'Krishan Sachinda, Lifestyle Brand Model for KIX',
     },
   ],
@@ -259,13 +262,13 @@ export const JOURNEY_DATA = {
     {
       tag: 'THEN',
       caption: 'Then — the original I Cafe store',
-      image: '/assets/showroom/icafe-original-store.jpg',
+      image: asset('assets/showroom/icafe-original-store.jpg'),
       alt: 'The original I Cafe mobile phones and accessories store',
     },
     {
       tag: 'NOW',
       caption: 'Now — the KIX Tech showroom, Minuwangoda',
-      image: '/assets/showroom/kix-storefront-minuwangoda.jpg',
+      image: asset('assets/showroom/kix-storefront-minuwangoda.jpg'),
       alt: 'The KIX Tech (Pvt) Ltd showroom storefront in Minuwangoda',
     },
   ],
@@ -274,7 +277,7 @@ export const JOURNEY_DATA = {
     title: 'From a small shop to a modern showroom.',
     description:
       'The move from I Cafe to KIX brought a premium showroom, a wider product range and a clear brand built around one promise: quality for every home.',
-    image: '/assets/showroom/kix-showroom-interior.jpg',
+    image: asset('assets/showroom/kix-showroom-interior.jpg'),
     imageCaption: 'Inside the KIX showroom, Minuwangoda',
     imageAlt: 'Inside the KIX showroom in Minuwangoda with track lighting and product tables',
     features: [
@@ -313,7 +316,7 @@ export const CUSTOMERS_DATA = {
       const n = String(idx + 1).padStart(2, '0');
       return {
         id: `icafe-${n}`,
-        src: `/assets/customers/icafe/icafe-customer-${n}.jpg`,
+        src: asset(`assets/customers/icafe/icafe-customer-${n}.jpg`),
         alt: `Happy customer at the original I Cafe store (#${idx + 1})`,
         caption: `I Cafe Customer · Moment ${idx + 1} of 24`,
       };
@@ -328,7 +331,7 @@ export const CUSTOMERS_DATA = {
       const n = String(idx + 1).padStart(2, '0');
       return {
         id: `kix-${n}`,
-        src: `/assets/customers/kix/kix-customer-${n}.jpg`,
+        src: asset(`assets/customers/kix/kix-customer-${n}.jpg`),
         alt: `Happy customer at the KIX Minuwangoda showroom (#${idx + 1})`,
         caption: `KIX Showroom Customer · Moment ${idx + 1} of 25`,
       };
@@ -345,19 +348,19 @@ export const TESTIMONIALS_DATA = {
     {
       name: 'Dananjaya Mendies',
       role: 'Customer',
-      image: '/assets/testimonials/testimonial-dananjaya-mendies.jpg',
+      image: asset('assets/testimonials/testimonial-dananjaya-mendies.jpg'),
       alt: 'Customer testimonial graphic from Dananjaya Mendies praising KIX TECH for 4K sports camera purchase and 10/10 service',
     },
     {
       name: 'Dammika Wijerathne',
       role: 'Customer',
-      image: '/assets/testimonials/testimonial-dammika-wijerathne.jpg',
+      image: asset('assets/testimonials/testimonial-dammika-wijerathne.jpg'),
       alt: 'Customer testimonial graphic from Dammika Wijerathne praising customer care at KIX TECH',
     },
     {
       name: 'Hasinda Iroshan',
       role: 'Customer',
-      image: '/assets/testimonials/testimonial-hasinda-iroshan.jpg',
+      image: asset('assets/testimonials/testimonial-hasinda-iroshan.jpg'),
       alt: 'Customer testimonial graphic from Hasinda Iroshan recommending KIX TECH for premium-quality tech gadgets',
     },
   ],
@@ -372,12 +375,12 @@ export const PARTNERSHIPS_DATA = {
     'This relationship gives our customers access to a dependable range of business-grade laptops from brands including Dell and HP, displayed and sold through the KIX showroom.',
   ],
   logoImage: {
-    src: '/assets/bosstech/bosstech-logo.jpg',
+    src: asset('assets/bosstech/bosstech-logo.jpg'),
     alt: 'BOSSTECH signage and brand identity',
     caption: 'BOSSTECH — Laptop supply & sourcing partner',
   },
   showroomImage: {
-    src: '/assets/bosstech/bosstech-kix-showroom-display.jpg',
+    src: asset('assets/bosstech/bosstech-kix-showroom-display.jpg'),
     alt: 'Laptops, phones and accessories on display at the KIX showroom',
     caption: 'Laptops, phones and accessories on display at the KIX showroom',
   },
@@ -389,12 +392,12 @@ export const PARTNERSHIPS_DATA = {
     items: [
       {
         title: 'HP laptop stock',
-        image: '/assets/bosstech/hp-laptop-stock.jpg',
+        image: asset('assets/bosstech/hp-laptop-stock.jpg'),
         alt: 'Rows of business-grade HP laptop stock sourced through BOSSTECH',
       },
       {
         title: 'Dell laptop stock',
-        image: '/assets/bosstech/dell-laptop-stock.jpg',
+        image: asset('assets/bosstech/dell-laptop-stock.jpg'),
         alt: 'Business-grade Dell laptop stock packed and ready for inspection',
       },
     ],
@@ -404,7 +407,7 @@ export const PARTNERSHIPS_DATA = {
     title: 'Working Together',
     leadDescription: 'The KIX and BOSSTECH teams together.',
     leadImage: {
-      src: '/assets/bosstech/kix-bosstech-team.jpg',
+      src: asset('assets/bosstech/kix-bosstech-team.jpg'),
       caption: 'The KIX team with BOSSTECH',
       alt: 'The KIX team standing together with BOSSTECH Sri Lanka',
     },
@@ -412,17 +415,17 @@ export const PARTNERSHIPS_DATA = {
       'Regular meetings and visits keep our laptop sourcing close and personal.',
     gallery: [
       {
-        src: '/assets/bosstech/bosstech-office-meeting.jpg',
+        src: asset('assets/bosstech/bosstech-office-meeting.jpg'),
         caption: 'A meeting at the BOSSTECH Sri Lanka office',
         alt: 'A meeting at the BOSSTECH Sri Lanka office',
       },
       {
-        src: '/assets/bosstech/bosstech-reviewing-products.jpg',
+        src: asset('assets/bosstech/bosstech-reviewing-products.jpg'),
         caption: 'Reviewing products together',
         alt: 'Reviewing KIX portfolio and products together at BOSSTECH',
       },
       {
-        src: '/assets/bosstech/bosstech-team-visit.jpg',
+        src: asset('assets/bosstech/bosstech-team-visit.jpg'),
         caption: 'With the BOSSTECH team',
         alt: 'KIX representatives with the BOSSTECH team',
       },
@@ -436,7 +439,7 @@ export const TECHNOLOGY_DATA = {
   title: 'Technology Division',
   subtitle: 'Smart Technology for Everyday Life.',
   banner: {
-    src: '/assets/technology/kix-showroom-banner.jpg',
+    src: asset('assets/technology/kix-showroom-banner.jpg'),
     caption: 'Inside the KIX showroom',
     alt: 'Panoramic view inside the KIX Tech showroom displaying DJI Neo drone, laptops, and headphones',
   },
@@ -479,17 +482,17 @@ export const TECHNOLOGY_DATA = {
       'From drones to everyday charging, every product is displayed so customers can see it before they buy.',
     gallery: [
       {
-        src: '/assets/technology/drones-creator-tech.jpg',
+        src: asset('assets/technology/drones-creator-tech.jpg'),
         caption: 'Drones and creator tech',
         alt: 'DJI Neo drone and creator tech displayed inside KIX showroom',
       },
       {
-        src: '/assets/technology/audio-charging-mounts.jpg',
+        src: asset('assets/technology/audio-charging-mounts.jpg'),
         caption: 'Audio, charging and mounts',
         alt: 'JBL, Soundcore audio, power banks, and Promate car mounts on wall shelving',
       },
       {
-        src: '/assets/technology/kix-product-display.jpg',
+        src: asset('assets/technology/kix-product-display.jpg'),
         caption: 'Product display at the KIX showroom',
         alt: 'Showroom wall display of smartphones, headphones, charging gear, and KIX branding',
       },
@@ -537,7 +540,7 @@ export const DIGITAL_DATA = {
   title: 'OUR WEBSITE IS LIVE.',
   subtitle: 'Original tech for every Sri Lankan, now online at www.kix.lk.',
   image: {
-    src: '/assets/digital/website-live-promo.jpg',
+    src: asset('assets/digital/website-live-promo.jpg'),
     alt: 'KIX Tech website www.kix.lk live on a laptop inside the showroom',
   },
   channels: [
@@ -579,17 +582,17 @@ export const COMMUNITY_DATA = {
     ],
     photos: [
       {
-        src: '/assets/community/aashiq-nazeer-portrait.jpg',
+        src: asset('assets/community/aashiq-nazeer-portrait.jpg'),
         caption: 'Aashiq Nazeer',
         alt: 'Aashiq Nazeer, Sri Lankan international Muay Thai champion',
       },
       {
-        src: '/assets/community/aashiq-nazeer-wbc-gold-2026.jpg',
+        src: asset('assets/community/aashiq-nazeer-wbc-gold-2026.jpg'),
         caption: 'First-ever WBC Muaythai World Championship gold for Sri Lanka, 2026',
         alt: 'Aashiq Nazeer winning Sri Lanka first-ever gold at WBC Muay Thai World Championship 2026 in Bangkok',
       },
       {
-        src: '/assets/community/kix-sponsorship-announcement.jpg',
+        src: asset('assets/community/kix-sponsorship-announcement.jpg'),
         caption: 'KIX sponsorship announcement',
         alt: 'KIX Official Technology Partner sponsorship announcement for Aashiq Nazeer',
       },
@@ -604,22 +607,22 @@ export const COMMUNITY_DATA = {
     ],
     photos: [
       {
-        src: '/assets/community/cricket-tournament-teams.jpg',
+        src: asset('assets/community/cricket-tournament-teams.jpg'),
         caption: 'Teams at the Lucky Mart Indoor Cricket Tournament',
         alt: 'Teams gathered at Sports Zone for the Lucky Mart Indoor Cricket Tournament Season 01 2026',
       },
       {
-        src: '/assets/community/cricket-best-bowler-award.jpg',
+        src: asset('assets/community/cricket-best-bowler-award.jpg'),
         caption: 'Presenting the Best Bowler award',
         alt: 'Store Manager Shehan Prasanga presenting the Best Bowler trophy on behalf of KIX',
       },
       {
-        src: '/assets/community/cricket-kix-player-gifts.jpg',
+        src: asset('assets/community/cricket-kix-player-gifts.jpg'),
         caption: 'KIX gifts for the players',
         alt: 'Shehan Prasanga presenting KIX gift bag and award to a tournament player',
       },
       {
-        src: '/assets/community/cricket-tournament-awards.jpg',
+        src: asset('assets/community/cricket-tournament-awards.jpg'),
         caption: 'Tournament awards, Season 01, 2026',
         alt: 'Trophies for the Lucky Mart Indoor Cricket Tournament Season 01 2026',
       },
@@ -635,22 +638,22 @@ export const COMMUNITY_DATA = {
     credit: 'Last Day 2026 A/L · ECON, ICON. Photography: Buwana Yasas Photography.',
     photos: [
       {
-        src: '/assets/education/education-award-presentation.jpg',
+        src: asset('assets/education/education-award-presentation.jpg'),
         caption: 'Founder & CEO Sajath Mohamed presenting KIX gift packs and prizes',
         alt: 'Sajath Mohamed presenting a KIX gift pack and prize to a top Economics student at Last Day 2026 A/L',
       },
       {
-        src: '/assets/education/education-event-guests.jpg',
+        src: asset('assets/education/education-event-guests.jpg'),
         caption: 'KIX leadership at the Last Day 2026 A/L event at ICON',
         alt: 'KIX team and guest educator seated at the Last Day 2026 A/L event at ICON',
       },
       {
-        src: '/assets/education/education-gift-table.jpg',
+        src: asset('assets/education/education-gift-table.jpg'),
         caption: 'Prizes, KIX gift packs and medals prepared for top performers',
         alt: 'Table of KIX gift bags, tablets, prizes, and medals at ICON',
       },
       {
-        src: '/assets/education/education-kix-bags-medals.jpg',
+        src: asset('assets/education/education-kix-bags-medals.jpg'),
         caption: 'KIX gift bags and 2026 Economics Target Paper Series medals',
         alt: 'Close-up of KIX Minuwangoda gift bags alongside 2026 Economics Target Paper Series medals',
       },
