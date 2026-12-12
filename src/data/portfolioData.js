@@ -220,10 +220,10 @@ export const PEOPLE_DATA = {
       alt: 'Maheshi, Brand Model for KIX',
     },
     {
-      name: 'Krishan Sachinda',
+      name: 'Krishan Sachintha',
       role: 'LIFESTYLE BRAND MODEL',
       image: asset('assets/brand-models/krishan-sachinda.jpg'),
-      alt: 'Krishan Sachinda, Lifestyle Brand Model for KIX',
+      alt: 'Krishan Sachintha, Lifestyle Brand Model for KIX',
     },
   ],
 };
