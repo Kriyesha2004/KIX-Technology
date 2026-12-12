@@ -602,8 +602,9 @@ button {
 
 .hero__bg {
   position: absolute;
-  inset: 0;
+  inset: -16px;
   z-index: 0;
+  will-change: filter;
 }
 
 .hero__bg img {
@@ -631,6 +632,7 @@ button {
   position: relative;
   z-index: 2;
   width: 100%;
+  will-change: filter;
 }
 
 .hero__grid {

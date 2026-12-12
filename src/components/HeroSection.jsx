@@ -1,13 +1,34 @@
-import React from 'react';
-import { motion } from 'framer-motion';
+import React, { useRef } from 'react';
+import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { ArrowDownRight, PhoneCall } from 'lucide-react';
 import { HERO_DATA } from '../data/portfolioData';
 import { KixLogo } from './KixLogo';
 
 export function HeroSection() {
+  const heroRef = useRef(null);
+  const shouldReduceMotion = useReducedMotion();
+
+  const { scrollYProgress } = useScroll({
+    target: heroRef,
+    offset: ['start start', 'end start'],
+  });
+
+  const filter = useTransform(
+    scrollYProgress,
+    [0, 1],
+    ['blur(0px)', 'blur(10px)']
+  );
+
+  const blurStyle = shouldReduceMotion ? undefined : { filter };
+
   return (
-    <section id="home" className="hero" aria-label="KIX Corporate Portfolio Cover">
-      <div className="hero__bg">
+    <section
+      id="home"
+      ref={heroRef}
+      className="hero"
+      aria-label="KIX Corporate Portfolio Cover"
+    >
+      <motion.div className="hero__bg" style={blurStyle}>
         <img
           src={HERO_DATA.image}
           alt={HERO_DATA.imageAlt}
@@ -15,10 +36,10 @@ export function HeroSection() {
           height={1050}
           loading="eager"
         />
-      </div>
+      </motion.div>
       <div className="hero__overlay" aria-hidden="true" />
 
-      <div className="container hero__content">
+      <motion.div className="container hero__content" style={blurStyle}>
         <div className="hero__grid">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
@@ -71,7 +92,7 @@ export function HeroSection() {
             <div className="hero__meta-location">{HERO_DATA.footerLocation}</div>
           </motion.aside>
         </div>
-      </div>
+      </motion.div>
     </section>
   );
 }
